@@ -1,0 +1,79 @@
+body, html { background: transparent !important; margin: 0 !important; overflow: hidden !important; }
+
+#chat-container, #chat {
+    position: absolute !important;
+    bottom: 50px !important;
+    left: 5vw !important;
+    width: 850px !important;
+    max-width: 850px !important;
+}
+
+.chat-message, .chat-item, .message {
+    background: #FFFFFF !important;
+    border-radius: 8px !important;
+    padding: 25px 35px !important;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-direction: row-reverse !important; 
+    font-family: 'Poppins', 'Segoe UI', sans-serif !important;
+    position: relative !important;
+    margin-top: 60px !important;
+    margin-bottom: 20px !important;
+}
+
+.chat-text, .message-text {
+    font-size: 22px !important;
+    font-weight: 600 !important;
+    color: #111111 !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+    margin: 0 !important;
+    flex: 1 !important;
+    padding-right: 25px !important;
+}
+
+.chat-img, .chat-avatar, .profile-img {
+    width: 100px !important;
+    height: 100px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    border: 4px solid #0A66C2 !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important;
+    margin: 0 !important;
+    display: block !important;
+    flex-shrink: 0 !important;
+}
+
+.chat-name, .chat-author, .author-name {
+    position: absolute !important;
+    top: -45px !important;
+    left: 0 !important;
+    background: #FFFFFF !important;
+    border-radius: 8px !important;
+    padding: 8px 18px !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #0A66C2 !important;
+    margin: 0 !important;
+    display: inline-block !important;
+    z-index: 10 !important;
+}
+
+.chat-message::after, .chat-item::after {
+    content: "#SomosVlep" !important;
+    position: absolute !important;
+    top: -45px !important;
+    right: 0 !important;
+    background: #FFFFFF !important;
+    border-radius: 8px !important;
+    padding: 8px 18px !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #0A66C2 !important;
+}
+
+.chat-badge, .chat-source, .source-icon, .chat-time { display: none !important; }
